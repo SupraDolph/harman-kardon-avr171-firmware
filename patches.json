@@ -1,0 +1,35 @@
+{
+  "original_sha256": "396f14e3aea394685647b5a366107fd7e4150283a2c42a04428c955ce3cdf34b",
+  "variants": {
+    "arc": {
+      "sha256": "29b867d6ac2d4b0db25dc99801b8b287c768c8146497494fa15c18a1d3f6fe94",
+      "changes": [
+        {
+          "offset": "0x9b6ce",
+          "before": "0120",
+          "after": "00bf"
+        }
+      ]
+    },
+    "arc-airplay-dlna": {
+      "sha256": "a0edbcc8fa5b0bbe7194a299f9141ab96613db615d725e3f1d89b7c6c412e213",
+      "changes": [
+        {
+          "offset": "0x79484",
+          "before": "07222c4900a8fef7aafb2b48fef78cfb020029490df10700fef7",
+          "after": "3348c06ccbf756fa01462d480278002a00d12948ccf767f821e0"
+        },
+        {
+          "offset": "0x7a8f6",
+          "before": "002806d005229a499948f5f710f8002808d19348c06ccaf714f801009048caf729fe03e094498d48caf724fe",
+          "after": "28b105229b499948f5f711f858b99448c06ccaf716f80146934800f63c00027802b98e48bee793498d48bbe7"
+        },
+        {
+          "offset": "0x9b6ce",
+          "before": "0120",
+          "after": "00bf"
+        }
+      ]
+    }
+  }
+}
