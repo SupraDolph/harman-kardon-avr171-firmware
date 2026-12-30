@@ -2,7 +2,9 @@
 
 Firmware communautaire expérimental basé sur la mise à jour USB AVR-1710 V002.23. La V3.5 réunit les correctifs HDMI ARC/CEC, la surveillance du lecteur DLNA et une nouvelle interface musicale pour DLNA et AirPlay. Les affichages de diagnostic ont été retirés de la TV et de la façade.
 
-**[Télécharger la V3.5 Nuit](https://github.com/SupraDolph/harman-kardon-avr171-firmware/releases/tag/v002.23-community.3.5)** · [Installation USB](#installation-usb) · [Reproduire le firmware](#reproduire-le-firmware) · [Soutenir le projet sur Ko-fi](https://ko-fi.com/supradolph)
+**[Télécharger la V3.5 Nuit](https://github.com/SupraDolph/harman-kardon-avr171-firmware/releases/tag/v002.23-community.3.5)** · [Installation USB](#installation-usb) · [Reproduire le firmware](#reproduire-le-firmware)
+
+<a href="https://ko-fi.com/supradolph"><img src="https://storage.ko-fi.com/cdn/kofi2.png" height="36" alt="Soutenir le projet sur Ko-fi"></a>
 
 > [!WARNING]
 > **Risque de blocage définitif de l’ampli.** Harman Kardon réserve la mise à jour d’origine à l’AVR-1710. Le retour matériel de ce projet concerne un seul AVR-171 qui utilisait déjà ce firmware constructeur. La compatibilité avec d’autres appareils ou révisions et la stabilité à long terme restent à confirmer. Aucune procédure de récupération après échec n’a été validée. En cas de doute sur le modèle ou le firmware de départ, ne lancez pas la mise à jour.
