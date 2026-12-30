@@ -11,11 +11,11 @@ Firmware communautaire expérimental basé sur la mise à jour USB AVR-1710 V002
 
 | Lecture DLNA | Pause AirPlay |
 | --- | --- |
-| ![Lecture DLNA avec titre, artiste, album, durée et jauge bleu roi](docs/nuit-dlna.png) | ![AirPlay en pause avec le temps écoulé](docs/nuit-airplay.png) |
+| ![Lecture DLNA avec titre, artiste, album, durée et jauge bleue](docs/nuit-dlna.png) | ![AirPlay en pause avec le temps écoulé](docs/nuit-airplay.png) |
 
-*Aperçus simulés avec les polices du firmware. Le bleu roi reproduit approximativement la teinte observée sur la TV. Le cadrage et la couleur peuvent varier.*
+*Aperçus simulés avec les polices du firmware. Le bleu RVB pur (`#0000FF`) des aperçus est une approximation visuelle de la teinte observée sur la TV. Le cadrage et la couleur peuvent varier.*
 
-La TV affiche la source en bleu roi sur fond noir, puis le titre, l’artiste et l’album en blanc. La façade indique le titre et le temps de lecture quand la source les transmet. Dans Apple Musique, utilisez le sélecteur AirPlay de l’application. La redirection de toute la sortie audio de macOS peut laisser le compteur à `00:00` sans titre. [AirBridge](https://github.com/SupraDolph/airbridge) permet aussi de transmettre les métadonnées vers AirPlay.
+La TV affiche la source en bleu sur fond noir, puis le titre, l’artiste et l’album en blanc. La façade indique le titre et le temps de lecture quand la source les transmet. Dans Apple Musique, utilisez le sélecteur AirPlay de l’application. La redirection de toute la sortie audio de macOS peut laisser le compteur à `00:00` sans titre. [AirBridge](https://github.com/SupraDolph/airbridge) permet aussi de transmettre les métadonnées vers AirPlay.
 
 La jauge de 24 segments apparaît quand la durée reçue est cohérente et inférieure à une heure. En DLNA, l’arrivée tardive du titre en début de piste ne fait plus systématiquement disparaître la durée. Si le total manque ou paraît périmé, seul le temps écoulé reste visible. Une pause signalée par le lecteur masque la jauge et affiche `PAUSE`.
 
